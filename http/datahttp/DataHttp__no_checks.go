@@ -7,6 +7,10 @@ package datahttp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataHttp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataHttp) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataHttp) validateGetStringAttributeParameters(terraformAttri
 }
 
 func (d *jsiiProxy_DataHttp) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataHttp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
